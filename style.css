@@ -1,0 +1,81 @@
+/* Importação de fonte do Google Fonts para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Estilos globais do corpo da página */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f8ff; /* Um tom de azul bem claro, quase branco */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Estilos do cabeçalho */
+.cabecalho {
+    background-color: #fff;
+    color: #007bff; /* Um azul mais vibrante */
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cabecalho h1 {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Estilos da área principal de conteúdo */
+.conteudo-principal {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Estilos para a seção de artigos */
+.secao-artigos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+/* Estilos para cada card de artigo */
+.card-artigo {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    flex: 1 1 300px; /* Isso faz com que os cards se ajustem e quebrem a linha */
+    transition: transform 0.3s ease;
+}
+
+.card-artigo:hover {
+    transform: translateY(-5px); /* Efeito ao passar o mouse */
+}
+
+.card-artigo h2 {
+    color: #0056b3; /* Um azul um pouco mais escuro para o título */
+    margin-top: 0;
+}
+
+.card-artigo p {
+    color: #666;
+}
+
+/* Estilos para o botão "Leia Mais" */
+.botao-leia-mais {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.botao-leia-mais:hover {
+    background-color: #0056b3;
+}
+
